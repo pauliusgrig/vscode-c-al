@@ -48,7 +48,7 @@
         {
             "comment": "keywords that delimit flow blocks or alter flow from within a block",
             "name": "keyword.control.flow.c-al",
-            "match": "\\b(?i:(AssertError|Begin|Case|Do|DownTo|Else|End|Event|Exit|FALSE|For|If|Local|Of|Repeat|Then|To|TRUE|Until|Var|While|With))\\b"
+            "match": "\\b(?i:(AssertError|Begin|Case|Do|DownTo|Else|End|Event|Exit|FALSE|For|If|Local|Of|Procedure|Repeat|Then|To|TRUE|Until|Var|While|With))\\b"
         },
         {
             "comment": "keyword operators that evaluate to True or False",
@@ -80,6 +80,11 @@
                     "include": "$self"
                 }
             ]
+        },
+        {
+            "comment": "C/AL procedure attributes e.g. [Integration], [Business], [External]",
+            "name": "storage.modifier.c-al",
+            "match": "\\[(?i:Business|External|HandlerFunctions|Integration|InherentPermissions|Normal|Obsolete|Permissions|ScopeAllowed|Scope|TryFunction|EventSubscriber|EventPublisher|InternalEvent|BusinessEvent|IntegrationEvent|Test|TransactionModel|CommitBehavior)\\]"
         },
         {
             "comment": "CaptionML and multi-language bracket values e.g. [ENU=Seller's text;SVE=Text]",
