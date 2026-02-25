@@ -1,5 +1,18 @@
 # Change Log
 
+Block comments /* ... */	cal
+Double-quoted strings	cal
+OBJECT <type> <id> <name> { } definition pattern	cal
+PROPERTIES { } section pattern	cal
+FIELDS { } section pattern	cal
+CODE { } section pattern	cal
+PROCEDURE / LOCAL PROCEDURE declaration pattern with @id	cal
+Variable declaration pattern (name@id : Type ;)	cal
+Keywords: OBJECT, PROPERTIES, FIELDS, CODE, PROCEDURE	cal
+Object type keywords: Table, Report, XMLport, MenuSuite	cal
+All the comprehensive built-in functions, properties, triggers, datatypes, operators, and number literals from the original c-al.tmLanguage.json are preserved. The cal.tmLanguage.json file can now be removed or kept as a backup.
+
+
 ### 0.0.11
 - Fix issue [#4](https://github.com/zodiacfireworks/vscode-c-al/issues/4)
 - Added more sample files

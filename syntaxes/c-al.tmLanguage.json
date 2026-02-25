@@ -82,6 +82,12 @@
             ]
         },
         {
+            "comment": "CaptionML and multi-language bracket values e.g. [ENU=Seller's text;SVE=Text]",
+            "name": "string.unquoted.caption.c-al",
+            "begin": "\\[(?:[A-Z]{2,3}=)",
+            "end": "\\]"
+        },
+        {
             "include": "#strings"
         },
         {
