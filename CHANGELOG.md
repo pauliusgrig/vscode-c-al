@@ -1,19 +1,37 @@
 # Change Log
 
-Block comments /* ... */	cal
-Double-quoted strings	cal
-OBJECT <type> <id> <name> { } definition pattern	cal
-PROPERTIES { } section pattern	cal
-FIELDS { } section pattern	cal
-CODE { } section pattern	cal
-PROCEDURE / LOCAL PROCEDURE declaration pattern with @id	cal
-Variable declaration pattern (name@id : Type ;)	cal
-Keywords: OBJECT, PROPERTIES, FIELDS, CODE, PROCEDURE	cal
-Object type keywords: Table, Report, XMLport, MenuSuite	cal
-All the comprehensive built-in functions, properties, triggers, datatypes, operators, and number literals from the original c-al.tmLanguage.json are preserved. The cal.tmLanguage.json file can now be removed or kept as a backup.
+## 0.0.16
+- Added double-quoted field/identifier reference highlighting (`"Ship-to Post Code"`, `"Location Code"`, etc.) as `variable.other.readwrite.c-al`
 
+## 0.0.15
+- Added `PROCEDURE` to control flow keywords
+- Added procedure attribute pattern for `[Integration]`, `[External]`, `[Business]`, `[EventSubscriber]`, `[IntegrationEvent]`, etc. as `storage.modifier.c-al`
 
-### 0.0.11
+## 0.0.14
+- Fixed apostrophes inside CaptionML values (e.g. `[ENU=Seller's VAT...]`) breaking syntax into string tokens
+- Added `string.unquoted.caption.c-al` pattern to match `[ENU=...;SVE=...]` bracket values as a unit
+
+## 0.0.13
+- Removed hardcoded `configurationDefaults` token colors — themes now apply their own colors for all scopes, ensuring readability on both dark and light themes
+
+## 0.0.12
+- Added `configurationDefaults` with bundled token colors so scopes are visible regardless of active theme
+
+## 0.0.11
+- Merged features from `cal.tmLanguage.json` into `c-al.tmLanguage.json`:
+  - Block comments `/* ... */`
+  - Double-quoted strings
+  - `OBJECT`, `PROPERTIES`, `FIELDS`, `CODE` section patterns
+  - `PROCEDURE` / `LOCAL PROCEDURE` declaration patterns
+  - Object type keywords: `Table`, `Report`, `XMLport`, `MenuSuite`
+- Added Node.js keyword import script (`update-keywords.js`) for `Book1.txt` TSV
+- Added all built-in functions, properties, triggers, datatypes from keyword list
+- Fixed missing `#builtin_datatypes` and `#builtin_triggers` includes in top-level patterns
+- Switched to theme-compatible scope names: `storage.type.c-al`, `support.function.c-al`, `support.constant.c-al`, `variable.language.c-al`
+- Fix issue [#4](https://github.com/zodiacfireworks/vscode-c-al/issues/4)
+- Added more sample files
+
+### 0.0.11 (original)
 - Fix issue [#4](https://github.com/zodiacfireworks/vscode-c-al/issues/4)
 - Added more sample files
 
