@@ -96,6 +96,11 @@
             "include": "#strings"
         },
         {
+            "comment": "Double-quoted field/identifier references e.g. \"Ship-to Post Code\"",
+            "name": "variable.other.readwrite.c-al",
+            "match": "\"[^\"]+\""
+        },
+        {
             "include": "#builtin_variables"
         },
         {
