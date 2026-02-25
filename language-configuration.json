@@ -1,31 +1,37 @@
 {
-    "comments": {
-        "lineComment": "//",
+  "comments": {
+    "lineComment": "//",
         "blockComment": [ 
             "{",
             "}" 
         ]
-    },
+  },
     // symbols used as brackets
-    "brackets": [
-        ["{", "}"],
-        ["[", "]"],
-        ["(", ")"]
-    ],
+  "brackets": [
+    ["{", "}"],
+    ["[", "]"],
+    ["(", ")"]
+  ],
     // symbols that are auto closed when typing
-    "autoClosingPairs": [
+  "autoClosingPairs": [
         ["{", "}"],
         ["[", "]"],
         ["(", ")"],
         ["\"", "\""],
         ["'", "'"]
-    ],
+  ],
     // symbols that that can be used to surround a selection
-    "surroundingPairs": [
-        ["{", "}"],
-        ["[", "]"],
-        ["(", ")"],
+  "surroundingPairs": [
+    ["{", "}"],
+    ["[", "]"],
+    ["(", ")"],
         ["\"", "\""],
-        ["'", "'"]
-    ]
+    ["'", "'"]
+  ],
+  "folding": {
+    "markers": {
+      "start": "^\\s*//\\s*#region",
+      "end": "^\\s*//\\s*#endregion"
+    }
+  }
 }

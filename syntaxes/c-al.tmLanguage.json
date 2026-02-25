@@ -119,7 +119,7 @@
             "match": "\\b(?i:(Query))\\b"
         },
         "builtin_triggers": {
-            "name": "entity.name.function.c-al",
+            "name": "support.function.c-al",
             "match": "\\b(?i:(OnAction|OnActivate|OnAfterAssignField|OnAfterAssignVariable|OnAfterExportRecord|OnAfterFormatField|OnAfterGetField|OnAfterGetRecord|OnAfterImportRecord|OnAfterInitRecord|OnAfterInput|OnAfterInsertRecord|OnAfterModifyRecord|OnAfterTestRun|OnAfterValidate|OnAssistEdit|OnBeforeEvaluateField|OnBeforeExportRecord|OnBeforeImportRecord|OnBeforeInput|OnBeforeInsertRecord|OnBeforeModifyRecord|OnBeforePassField|OnBeforePassVariable|OnBeforePutRecord|OnBeforeTestRun|OnClosePage|OnControlAddin|OnDeactivate|OnDelete|OnDeleteRecord|OnDrillDown|OnFindRecord|OnFormat|OnInit|OnInitReport|OnInitXMLport|OnInputChange|OnInsert|OnInsertRecord|OnLookup|OnModify|OnModifyRecord|OnNewRecord|OnNextRecord|OnOpenPage|OnPostDataItem|OnPostReport|OnPostSection|OnPostXMLport|OnPreDataItem|OnPreReport|OnPreSection|OnPreXMLItem|OnPreXMLport|OnPush|OnQueryClosePage|OnRename|OnTimer|OnValidate))\\b"
         },
         "builtin_variables": {
